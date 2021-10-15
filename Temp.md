@@ -1,6 +1,8 @@
 오픈스택의 기본적인 구성 설명
 https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1QX4X0W4dkC1cqq8cNHrHTMJOKVZLi1PA%2Fview%3Fusp%3Ddrive_web&data=04%7C01%7Csummit%40lgcns.com%7C7986ded48e0142351b7e08d98f9a835a%7Cfab2d60fe6144f9db2ad9fb1397f2efe%7C0%7C0%7C637698717361846454%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=RJz9ZU1U19Gl2sGf84cGFn7g6q2u4%2FWLZgqTlXFwGQo%3D&reserved=0
 
+https://drive.google.com/file/d/1MCVAAtP8slbeM1HNzjNyk2c1lpMqol8w/view?usp=drive_web
+
 오픈스택 운영을 위한 설명
 https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1EPIG6kz7bnfxyogfbuOl5F0KJUY184If%2Fview%3Fusp%3Ddrive_web&data=04%7C01%7Csummit%40lgcns.com%7C7986ded48e0142351b7e08d98f9a835a%7Cfab2d60fe6144f9db2ad9fb1397f2efe%7C0%7C0%7C637698717361856442%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=Z8Hern2iakKEnJFn5%2Fl2ElruXnFRopTmpNILnRdbKeA%3D&reserved=0
 
